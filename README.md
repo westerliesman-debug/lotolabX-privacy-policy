@@ -1,0 +1,1 @@
+# lotolabX-privacy-policy
